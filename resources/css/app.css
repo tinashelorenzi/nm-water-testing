@@ -1,11 +1,24 @@
-@import 'tailwindcss';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
-@source '../**/*.blade.php';
-@source '../**/*.js';
+/* Custom styles for NM Water Testing */
+@layer base {
+    body {
+        font-family: 'Montserrat', 'Open Sans', system-ui, sans-serif;
+    }
+}
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+@layer components {
+    .btn-primary {
+        @apply bg-royal-blue text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors duration-200;
+    }
+    
+    .btn-secondary {
+        @apply bg-water-blue text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 transition-colors duration-200;
+    }
+    
+    .btn-outline {
+        @apply border-2 border-royal-blue text-royal-blue px-6 py-3 rounded-lg font-semibold hover:bg-royal-blue hover:text-white transition-colors duration-200;
+    }
 }
